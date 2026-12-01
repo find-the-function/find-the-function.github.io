@@ -3,8 +3,8 @@
 ## Table of Contents
 
 * [Overview](#overview)
-* [Milestone Project Pages](#milestone-project-pages)
 * [Page Mockups](#page-mockups)
+* [Development History](#development-history)
 * [Our Team](#our-team)
 
 ## Overview
@@ -28,16 +28,6 @@ to discover a community that shares their interests.
 
 <https://find-the-function.vercel.app/>
 
-## Milestone Project Pages
-
-### M1 Project Page
-
-<https://github.com/orgs/find-the-function/projects/2/views/1>
-
-### M2 Project Page
-
-<https://github.com/orgs/find-the-function/projects/3>
-
 ## Page Mockups
 
 ### Landing Page
@@ -55,6 +45,30 @@ to discover a community that shares their interests.
 ### Admin home page
 
 ![admin home page](/img/Ftf-Admin-Home-Mockup.png)
+
+## Development History
+
+Find the Function was developed according to [Issue-Driven Project Management guidelines](https://courses.ics.hawaii.edu/ics314f26/morea/project-management/reading-guidelines-idpm.html).
+
+### Milestone 1: Mockup Development
+
+The goal of Milestone 1 was to implement mockup versions of our primary pages.
+
+<https://github.com/orgs/find-the-function/projects/2/views/1>
+
+### M2 Project Page: Implement Post Functionality
+
+Milestone 2 involved creating posts and viewing them, which involved
+creating the post data model, implementing a form to create posts,
+and an interface for displaying individual posts.
+
+<https://github.com/orgs/find-the-function/projects/3>
+
+### M3
+
+In progress...
+
+<https://github.com/orgs/find-the-function/projects/4/views/2>
 
 ## Our Team
 
