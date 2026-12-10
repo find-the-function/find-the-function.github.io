@@ -72,6 +72,12 @@ In progress...
 
 <https://github.com/orgs/find-the-function/projects/4/views/2>
 
+### Feedback
+
+Emersen Van Horn
+
+It's very simplistic, could use more refined looks
+
 ## Our Team
 
 * **Jordan Wong** is a Computer Science major in his second year at UH Mānoa.
