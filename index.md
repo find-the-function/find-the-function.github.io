@@ -30,15 +30,15 @@ It's difficult for them to experience the fun parts of campus life.
 Find the Function provides an easy way for incoming and current students
 to discover a community that shares their interests.
 
-## Page Mockups
+## Page Previews
 
 ### Landing Page
 
-![landing page mockup](/img/FtF-Landing-Mockup.png)
+![landing page](/img/FtF-Landing-Mockup.png)
 
 ### User Homepage
 
-![user homepage mockup](/img/Ftf-User-Home-Mockup.png)
+![user homepage](/img/Ftf-Home-1.png)
 
 ### User Interest Page
 
