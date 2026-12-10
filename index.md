@@ -42,7 +42,7 @@ to discover a community that shares their interests.
 
 ### User Interest Page
 
-![user interest page](/img/Ftf-Interests-Mockup.png)
+![user interest page](/img/interests-page-m3.png)
 
 ### Admin home page
 
