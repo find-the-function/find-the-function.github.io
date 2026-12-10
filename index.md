@@ -46,7 +46,7 @@ to discover a community that shares their interests.
 
 ### Admin home page
 
-![admin home page](/img/Ftf-Admin-Home-Mockup.png)
+![admin home page](/img/admin-home-m3.png)
 
 ## Development History
 
