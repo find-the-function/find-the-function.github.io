@@ -1,5 +1,7 @@
 # Find the Function
 
+[![ci-find-the-function](https://github.com/find-the-function/find-the-function/actions/workflows/ci.yml/badge.svg)](https://github.com/find-the-function/find-the-function/actions/workflows/ci.yml)
+
 ## Table of Contents
 
 * [Overview](#overview)
