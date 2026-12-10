@@ -15,6 +15,7 @@
 * [Overview](#overview)
 * [User Guide](#user-guide)
 * [Development History](#development-history)
+* [Feedback](#feedback)
 * [Our Team](#our-team)
 
 ## Overview
