@@ -2,6 +2,14 @@
 
 [![ci-find-the-function](https://github.com/find-the-function/find-the-function/actions/workflows/ci.yml/badge.svg)](https://github.com/find-the-function/find-the-function/actions/workflows/ci.yml)
 
+**GitHub Organization**
+
+<https://github.com/find-the-function/>
+
+**Deployed Site**
+
+<https://find-the-function.vercel.app/>
+
 ## Table of Contents
 
 * [Overview](#overview)
@@ -21,14 +29,6 @@ It's difficult for them to experience the fun parts of campus life.
 
 Find the Function provides an easy way for incoming and current students
 to discover a community that shares their interests.
-
-### GitHub Organization
-
-<https://github.com/find-the-function>
-
-### Deployment
-
-<https://find-the-function.vercel.app/>
 
 ## Page Mockups
 
