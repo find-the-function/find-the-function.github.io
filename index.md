@@ -13,7 +13,7 @@
 ## Table of Contents
 
 * [Overview](#overview)
-* [Page Mockups](#page-mockups)
+* [Page Previews](#page-previews)
 * [Development History](#development-history)
 * [Our Team](#our-team)
 
