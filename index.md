@@ -2,11 +2,11 @@
 
 [![ci-find-the-function](https://github.com/find-the-function/find-the-function/actions/workflows/ci.yml/badge.svg)](https://github.com/find-the-function/find-the-function/actions/workflows/ci.yml)
 
-**GitHub Organization**
+## GitHub Organization
 
 <https://github.com/find-the-function/>
 
-**Deployed Site**
+## Deployed Site
 
 <https://find-the-function.vercel.app/>
 
