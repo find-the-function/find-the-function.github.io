@@ -13,7 +13,7 @@
 ## Table of Contents
 
 * [Overview](#overview)
-* [Page Previews](#page-previews)
+* [User Guide](#user-guide)
 * [Development History](#development-history)
 * [Our Team](#our-team)
 
@@ -30,7 +30,7 @@ It's difficult for them to experience the fun parts of campus life.
 Find the Function provides an easy way for incoming and current students
 to discover a community that shares their interests.
 
-## Page Previews
+## User Guide
 
 ### Landing Page
 
