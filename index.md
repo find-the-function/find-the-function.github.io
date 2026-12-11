@@ -49,6 +49,44 @@ to discover a community that shares their interests.
 
 ![admin home page](/img/admin-home-m3.png)
 
+## Developer Guide
+
+If you would like to run the site locally, here's how to do it.
+
+1. First, install [PostgreSQL](https://www.postgresql.org/download/) and [Node.js](https://nodejs.org/).
+   Then create a database for your application.
+
+    ```console
+    
+    $ createdb find-the-function
+    Password:
+    $
+    
+    ```
+
+    Alternatively, you may also use a cloud Postgres database
+    with a provider such as [Neon](https://neon.com).
+
+2. Clone the [Find the Function repository](https://github.com/find-the-function/find-the-function/)
+   to your machine.
+3. Open the project in your IDE and run `pnpm i` to install the dependencies.
+   If you do not have pnpm installed, you may install it with `npm install -g pnpm`.
+4. Create a file called `.env` in the root of the project.
+   Fill it with the follow information (replace the bracketed info
+   with the credentials for the Postgres user used to create the database):
+
+   ```dotenv
+   DATABASE_URL="postgresql://[username]:[password]@localhost:5432/find-the-function?schema=public"
+   
+   # Auth Secret
+   AUTH_SECRET=Xmtn263YTsiFyQufW7V5YmfYGa3pZMsc
+   AUTH_URL=http://localhost:3000
+   ```
+
+   Note: if using a cloud database, replace the entire URL
+   with the one from your provider,
+   ensuring you maintain the surrounding quotation marks.
+
 ## Development History
 
 Find the Function was developed according to [Issue-Driven Project Management guidelines](https://courses.ics.hawaii.edu/ics314f26/morea/project-management/reading-guidelines-idpm.html).
