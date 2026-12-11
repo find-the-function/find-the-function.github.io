@@ -65,7 +65,7 @@ If you would like to run the site locally, here's how to do it.
     ```
 
     Alternatively, you may also use a cloud Postgres database
-    with a provider such as [Neon](https://neon.com)
+    with a provider such as [Neon](https://neon.com).
 
 2. Clone the [Find the Function repository](https://github.com/find-the-function/find-the-function/)
    to your machine.
