@@ -58,7 +58,7 @@ If you would like to run the site locally, here's how to do it.
 
     ```console
     
-    $ createdb digits
+    $ createdb find-the-function
     Password:
     $
     
@@ -71,6 +71,20 @@ If you would like to run the site locally, here's how to do it.
    to your machine.
 3. Open the project in your IDE and run `pnpm i` to install the dependencies.
    If you do not have pnpm installed, you may install it with `npm install -g pnpm`.
+4. Create a file called `.env` in the root of the project.
+   Fill it with the follow information (replace the bracketed info with your own):
+
+   ```dotenv
+   DATABASE_URL="postgresql://[username]:[password]@localhost:5432/find-the-function?schema=public"
+   
+   # Auth Secret
+   AUTH_SECRET=Xmtn263YTsiFyQufW7V5YmfYGa3pZMsc
+   AUTH_URL=http://localhost:3000
+   ```
+
+   Note: if using a cloud database, replace the entire URL
+   with the one from your provider,
+   ensuring you maintain the surrounding quotation marks.
 
 ## Development History
 
