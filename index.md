@@ -72,7 +72,8 @@ If you would like to run the site locally, here's how to do it.
 3. Open the project in your IDE and run `pnpm i` to install the dependencies.
    If you do not have pnpm installed, you may install it with `npm install -g pnpm`.
 4. Create a file called `.env` in the root of the project.
-   Fill it with the follow information (replace the bracketed info with your own):
+   Fill it with the follow information (replace the bracketed info
+   with the credentials for the Postgres user used to create the database):
 
    ```dotenv
    DATABASE_URL="postgresql://[username]:[password]@localhost:5432/find-the-function?schema=public"
