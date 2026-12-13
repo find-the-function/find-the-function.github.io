@@ -49,6 +49,114 @@ to discover a community that shares their interests.
 
 ![admin home page](/img/admin-home-m3.png)
 
+## Developer Guide
+
+Want to run the system yourself or contribute to development? Follow the steps below!
+
+### Installation and Setup
+
+1. Install (or verify you have installed)
+   [PostgreSQL](https://www.postgresql.org/download/) and [Node.js](https://nodejs.org/).
+
+2. Create a database for your application.
+
+    ```console
+    
+    $ createdb find-the-function
+    Password:
+    $
+    
+    ```
+
+    Alternatively, you may also use a cloud Postgres database
+    with a provider such as [Neon](https://neon.com).
+
+3. Clone the [Find the Function repository](https://github.com/find-the-function/find-the-function/)
+   to your machine.
+4. Open the project in your IDE and run `pnpm i` to install the dependencies.
+   If you do not have pnpm installed, you may install it with `npm install -g pnpm`.
+5. Create a file called `.env` in the root of the project.
+   Fill it with the follow information (replace the bracketed info
+   with the credentials for the Postgres user used to create the database):
+
+   ```dotenv
+   DATABASE_URL="postgresql://[username]:[password]@localhost:5432/find-the-function?schema=public"
+   
+   # Auth Secret
+   AUTH_SECRET=Xmtn263YTsiFyQufW7V5YmfYGa3pZMsc
+   AUTH_URL=http://localhost:3000
+   ```
+
+   Note: if using a cloud database, replace the entire URL
+   with the one from your provider,
+   ensuring you maintain the surrounding quotation marks.
+6. Run `pnpm prisma migrate dev` to apply the database migrations.
+7. Generate the Prisma client with `pnpm prisma generate`.
+8. Seed the database with some development data using `pnpm run seed`.
+
+### Running the System
+
+If you have set everything up correctly,
+you should now be able to run the system with `pnpm run dev`:
+
+```console
+   
+   $ pnpm run dev
+   
+      > next dev
+   
+      ▲ Next.js 16.4.6 (Turbopack)
+      - Local:         http://localhost:3000
+      - Network:       http://XXX.XXX.XXX.XXX:3000
+      - Environments: .env
+        ✓ Ready in XXXms
+        ✓ Running next.config.mjs took XXXms
+   
+```
+
+View the site by going to <http://localhost:3000> in your browser.
+You may log in with the credentials provided in `config/settings.development.json`
+or create a new account.
+
+#### Building the Production Site
+
+To build the system for a production environment, run `pnpm run build`.
+
+To run the production server, run `pnpm run start`.
+
+#### Running the Test Suite
+
+Find the Function uses Playwright for integration testing. To run the tests,
+follow the steps below:
+
+1. Run `pnpm run build` to build the site,
+   or have an active dev or production site running in another console session.
+2. If you are running the tests for the first time,
+   run `pnpm exec playwright install` to install
+   the browsers used for testing.
+3. Run the tests with `pnpm run playwright`.
+
+### Making Modifications
+
+If you would like to make modifications, begin by [forking the repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo).
+
+Our project generally follows the [Next.js project structure](https://nextjs.org/docs/app/getting-started/project-structure).
+In particular, application code is contained in the `src` folder
+and components are stored in a folder at the same level as `app`.
+
+#### Updating the Database Models
+
+The database object models are stored in `prisma/schema.prisma`.
+If you have made changes to the schema, be sure to:
+
+1. Run `pnpm prisma migrate dev`
+   and pick a descriptive name for your migration.
+   This generates a new migration in the migrations folder and is how prisma
+   keeps track of schema changes.
+   The generated migration should be committed with your schema changes.
+   Note: this command should only be run on a development database.
+2. Run `pnpm prisma generate` to update the Prisma client.
+
 ## Development History
 
 Find the Function was developed according to [Issue-Driven Project Management guidelines](https://courses.ics.hawaii.edu/ics314f26/morea/project-management/reading-guidelines-idpm.html).
