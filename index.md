@@ -139,6 +139,19 @@ Our project generally follows the [Next.js project structure](https://nextjs.org
 In particular, application code is contained in the `src` folder
 and components are stored in a folder at the same level as `app`.
 
+#### Updating the Database Models
+
+The database object models are stored in `prisma/schema.prisma`.
+If you have made changes to the schema, be sure to:
+
+1. Run `pnpm prisma migrate dev`
+   and pick a descriptive name for your migration.
+   This generates a new migration in the migrations folder and is how prisma
+   keeps track of schema changes.
+   The generated migration should be committed with your schema changes.
+   Note: this command should only be run on a development database.
+2. Run `pnpm prisma generate` to update the Prisma client.
+
 ## Development History
 
 Find the Function was developed according to [Issue-Driven Project Management guidelines](https://courses.ics.hawaii.edu/ics314f26/morea/project-management/reading-guidelines-idpm.html).
