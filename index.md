@@ -175,9 +175,18 @@ and an interface for displaying individual posts.
 
 <https://github.com/orgs/find-the-function/projects/3>
 
-### Milestone 3
+### Milestone 3: Event Filtering and Polish
 
-In progress...
+Milestone 3 focused on implementing the last bits of required functionality:
+allowing users to save their interests and automatically filter posts
+based on those interests.
+
+In addition, we polished up the appearance,  improved the event listing by
+sorting by date and hiding past events, fixed bugs,
+and implemented availability tests for all pages.
+
+On the non-technical side, we improved our documentation and obtained feedback
+from UH community members (documented below).
 
 <https://github.com/orgs/find-the-function/projects/4/views/2>
 
