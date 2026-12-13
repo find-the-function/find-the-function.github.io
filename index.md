@@ -55,7 +55,8 @@ Want to run the system yourself or contribute to development? Follow the steps b
 
 ### Installation and Setup
 
-1. First, install [PostgreSQL](https://www.postgresql.org/download/) and [Node.js](https://nodejs.org/).
+1. First, install (or verify you have installed)
+   [PostgreSQL](https://www.postgresql.org/download/) and [Node.js](https://nodejs.org/).
    Then create a database for your application.
 
     ```console
