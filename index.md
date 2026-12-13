@@ -133,6 +133,12 @@ follow the steps below:
 
 ### Making Modifications
 
+If you would like to make modifications, begin by [forking the repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo).
+
+Our project generally follows the [Next.js project structure](https://nextjs.org/docs/app/getting-started/project-structure).
+In particular, application code is contained in the `src` folder
+and components are stored in a folder at the same level as `app`.
+
 ## Development History
 
 Find the Function was developed according to [Issue-Driven Project Management guidelines](https://courses.ics.hawaii.edu/ics314f26/morea/project-management/reading-guidelines-idpm.html).
