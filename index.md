@@ -55,9 +55,10 @@ Want to run the system yourself or contribute to development? Follow the steps b
 
 ### Installation and Setup
 
-1. First, install (or verify you have installed)
+1. Install (or verify you have installed)
    [PostgreSQL](https://www.postgresql.org/download/) and [Node.js](https://nodejs.org/).
-   Then create a database for your application.
+
+2. Create a database for your application.
 
     ```console
     
@@ -70,11 +71,11 @@ Want to run the system yourself or contribute to development? Follow the steps b
     Alternatively, you may also use a cloud Postgres database
     with a provider such as [Neon](https://neon.com).
 
-2. Clone the [Find the Function repository](https://github.com/find-the-function/find-the-function/)
+3. Clone the [Find the Function repository](https://github.com/find-the-function/find-the-function/)
    to your machine.
-3. Open the project in your IDE and run `pnpm i` to install the dependencies.
+4. Open the project in your IDE and run `pnpm i` to install the dependencies.
    If you do not have pnpm installed, you may install it with `npm install -g pnpm`.
-4. Create a file called `.env` in the root of the project.
+5. Create a file called `.env` in the root of the project.
    Fill it with the follow information (replace the bracketed info
    with the credentials for the Postgres user used to create the database):
 
@@ -89,9 +90,9 @@ Want to run the system yourself or contribute to development? Follow the steps b
    Note: if using a cloud database, replace the entire URL
    with the one from your provider,
    ensuring you maintain the surrounding quotation marks.
-5. Run `pnpm prisma migrate dev` to apply the database migrations.
-6. Generate the Prisma client with `pnpm prisma generate`.
-7. Seed the database with some development data using `pnpm run seed`.
+6. Run `pnpm prisma migrate dev` to apply the database migrations.
+7. Generate the Prisma client with `pnpm prisma generate`.
+8. Seed the database with some development data using `pnpm run seed`.
 
 ### Running the System
 
