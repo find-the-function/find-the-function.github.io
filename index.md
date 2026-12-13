@@ -167,7 +167,7 @@ The goal of Milestone 1 was to implement mockup versions of our primary pages.
 
 <https://github.com/orgs/find-the-function/projects/2/views/1>
 
-### M2 Project Page: Implement Post Functionality
+### Milestone 2: Implement Post Functionality
 
 Milestone 2 involved creating posts and viewing them, which involved
 creating the post data model, implementing a form to create posts,
@@ -175,7 +175,7 @@ and an interface for displaying individual posts.
 
 <https://github.com/orgs/find-the-function/projects/3>
 
-### M3
+### Milestone 3
 
 In progress...
 
