@@ -89,8 +89,34 @@ Want to run the system yourself or contribute to development? Follow the steps b
    with the one from your provider,
    ensuring you maintain the surrounding quotation marks.
 5. Run `pnpm prisma migrate dev` to apply the database migrations.
+6. Generate the Prisma client with `pnpm prisma generate`.
+7. Seed the database with some development data using `pnpm run seed`.
 
-### Running the Site
+### Running the System
+
+If you have set everything up correctly,
+you should now be able to run the system with `pnpm run dev`:
+
+```console
+   
+   $ pnpm run dev
+   
+      > next dev
+   
+      ▲ Next.js 16.4.6 (Turbopack)
+      - Local:         http://localhost:3000
+      - Network:       http://XXX.XXX.XXX.XXX:3000
+      - Environments: .env
+        ✓ Ready in XXXms
+        ✓ Running next.config.mjs took XXXms
+   
+```
+
+View the site by going to <http://localhost:3000> in your browser.
+You may log in with the credentials provided in `config/settings.development.json`
+or create a new account.
+
+####
 
 ### Making Modifications
 
