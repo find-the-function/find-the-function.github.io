@@ -131,7 +131,10 @@ follow the steps below:
 
 1. Run `pnpm run build` to build the site,
    or have an active dev or production site running in another console session.
-2. Run the tests with `pnpm run playwright`.
+2. If you are running the tests for the first time,
+   run `pnpm exec playwright install` to install
+   the browsers used for testing.
+3. Run the tests with `pnpm run playwright`.
 
 ### Making Modifications
 
