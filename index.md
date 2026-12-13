@@ -51,7 +51,9 @@ to discover a community that shares their interests.
 
 ## Developer Guide
 
-If you would like to run the site locally, here's how to do it.
+Want to run the system yourself or contribute to development? Follow the steps below!
+
+### Installation and Setup
 
 1. First, install [PostgreSQL](https://www.postgresql.org/download/) and [Node.js](https://nodejs.org/).
    Then create a database for your application.
@@ -86,6 +88,11 @@ If you would like to run the site locally, here's how to do it.
    Note: if using a cloud database, replace the entire URL
    with the one from your provider,
    ensuring you maintain the surrounding quotation marks.
+5. Run `pnpm prisma migrate dev` to apply the database migrations.
+
+### Running the Site
+
+### Making Modifications
 
 ## Development History
 
