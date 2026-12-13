@@ -116,7 +116,20 @@ View the site by going to <http://localhost:3000> in your browser.
 You may log in with the credentials provided in `config/settings.development.json`
 or create a new account.
 
-####
+#### Building the Production Site
+
+To build the system for a production environment, run `pnpm run build`.
+
+To run the production server, run `pnpm run start`.
+
+#### Running the Test Suite
+
+Find the Function uses Playwright for integration testing. To run the tests,
+follow the steps below:
+
+1. Run `pnpm run build` to build the site,
+   or have an active dev or production site running in another console session.
+2. Run the tests with `pnpm run playwright`.
 
 ### Making Modifications
 
