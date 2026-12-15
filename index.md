@@ -35,7 +35,7 @@ to discover a community that shares their interests.
 
 ### Landing Page
 
-![landing page](/img/landing-page-m3.png)
+![landing page](/img/landing-page-m3.jpg)
 
 ### User Homepage
 
