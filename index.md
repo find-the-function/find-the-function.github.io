@@ -35,7 +35,7 @@ to discover a community that shares their interests.
 
 ### Landing Page
 
-![landing page](/img/FtF-Landing-Mockup.png)
+![landing page](/img/landing-page-m3.png)
 
 ### User Homepage
 
