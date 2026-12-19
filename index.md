@@ -35,11 +35,13 @@ to discover a community that shares their interests.
 
 ### Landing Page
 
+When a new or signed-out user visits the site, they are greeted by the landing page.
+Here, they can sign in or register a new account.
 ![landing page](/img/FtF-Landing-Mockup.png)
 
 ### User Homepage
 
-![user homepage](/img/Ftf-Home-1.png)
+![user homepage](/img/user-home-m3.png)
 
 ### User Interest Page
 
