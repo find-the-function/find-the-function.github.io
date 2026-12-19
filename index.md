@@ -33,6 +33,8 @@ to discover a community that shares their interests.
 
 ## User Guide
 
+This section documents the features and functionality available to users.
+
 ### Landing Page
 
 When a new or signed-out user visits the site, they are greeted by the landing page.
