@@ -54,6 +54,10 @@ saved interests.
 
 ![post event form page](img/add-event-m3.png)
 
+### My Events
+
+### Editing an Event's Details
+
 ### User Interest Page
 
 Here, users can update their interests.
