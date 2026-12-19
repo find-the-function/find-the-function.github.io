@@ -52,14 +52,22 @@ saved interests.
 
 ### Posting a New Event
 
+Users can click on "New Post" to post a new event.
+If they have an external image link, they can include it
+in the image URL field.
 ![post event form page](img/add-event-m3.png)
 
 ### My Events
 
+Users can view and manage their posts on the My Events page.
+This page allows them to edit or delete their posts.
 ![my events list page](img/my-events-m3.png)
 
 ### Editing an Event's Details
 
+Clicking on the button to edit an event takes the user to
+the edit form. Here they can update any event details
+that have changed or contain errors.
 ![edit event form page](img/edit-event-m3.png)
 
 ### User Interest Page
