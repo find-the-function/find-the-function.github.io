@@ -77,7 +77,7 @@ events on the database, including past events. They can
 modify any event, such as to remove inappropriate content.
 They can also see all users who have signed up from this page.
 The page can be accessed by clicking on the admin user's email
-from the navbar and then clicking 'Admin Dashboard'.
+from the navbar and then clicking "Admin Dashboard".
 ![admin home page](/img/admin-home-m3.png)
 
 ## Developer Guide
