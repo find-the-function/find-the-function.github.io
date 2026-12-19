@@ -33,20 +33,61 @@ to discover a community that shares their interests.
 
 ## User Guide
 
+This section documents the features and functionality available to users.
+
 ### Landing Page
 
+When a new or signed-out user visits the site, they are greeted by the landing page.
+Here, they can sign in or register a new account.
 ![landing page](/img/landing-page-m3.jpg)
 
 ### User Homepage
 
-![user homepage](/img/Ftf-Home-1.png)
+After signing in, users are taken to the user homepage.
+Here, they can see upcoming and ongoing events posted
+by other users or themselves.
+They can use the filter button to show different events
+or search for events during a certain time period.
+Note that updating the filter will not affect the user's
+saved interests.
+![user homepage](/img/user-home-m3.png)
+
+### Posting a New Event
+
+Users can click on "New Post" to post a new event.
+If they have an external image link, they can include it
+in the image URL field.
+![post event form page](img/add-event-m3.png)
+
+### My Events
+
+Users can view and manage their posts on the My Events page.
+This page allows them to edit or delete their posts.
+![my events list page](img/my-events-m3.png)
+
+### Editing an Event's Details
+
+Clicking on the button to edit an event takes the user to
+the edit form. Here they can update any event details
+that have changed or contain errors.
+![edit event form page](img/edit-event-m3.png)
 
 ### User Interest Page
 
+Here, users can update their interests.
+These interests are used to personalize their homepage
+by filtering the list to only show events that match
+their interests by default.
 ![user interest page](/img/interests-page-m3.png)
 
-### Admin home page
+### Admin Dashboard Page
 
+This page allows users with the Admin role to view all
+events on the database, including past events. They can
+modify any event, such as to remove inappropriate content.
+They can also see all users who have signed up from this page.
+The page can be accessed by clicking on the admin user's email
+from the navbar and then clicking "Admin Dashboard".
 ![admin home page](/img/admin-home-m3.png)
 
 ## Developer Guide
