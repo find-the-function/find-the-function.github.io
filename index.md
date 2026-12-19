@@ -56,6 +56,8 @@ saved interests.
 
 ### My Events
 
+![my events list page](img/my-events-m3.png)
+
 ### Editing an Event's Details
 
 ![edit event form page](img/edit-event-m3.png)
