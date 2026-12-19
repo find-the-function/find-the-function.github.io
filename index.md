@@ -58,6 +58,8 @@ saved interests.
 
 ### Editing an Event's Details
 
+![edit event form page](img/edit-event-m3.png)
+
 ### User Interest Page
 
 Here, users can update their interests.
