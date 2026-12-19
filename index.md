@@ -50,6 +50,10 @@ Note that updating the filter will not affect the user's
 saved interests.
 ![user homepage](/img/user-home-m3.png)
 
+### Posting a New Event
+
+![post event form page](img/add-event-m3.png)
+
 ### User Interest Page
 
 Here, users can update their interests.
