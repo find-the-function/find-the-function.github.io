@@ -41,14 +41,31 @@ Here, they can sign in or register a new account.
 
 ### User Homepage
 
+After signing in, users are taken to the user homepage.
+Here, they can see upcoming and ongoing events posted
+by other users or themselves.
+They can use the filter button to show different events
+or search for events during a certain time period.
+Note that updating the filter will not affect the user's
+saved interests.
 ![user homepage](/img/user-home-m3.png)
 
 ### User Interest Page
 
+Here, users can update their interests.
+These interests are used to personalize their homepage
+by filtering the list to only show events that match
+their interests by default.
 ![user interest page](/img/interests-page-m3.png)
 
-### Admin home page
+### Admin Dashboard Page
 
+This page allows users with the Admin role to view all
+events on the database, including past events. They can
+modify any event, such as to remove inappropriate content.
+They can also see all users who have signed up from this page.
+The page can be accessed by clicking on the admin user's email
+from the navbar and then clicking 'Admin Dashboard'.
 ![admin home page](/img/admin-home-m3.png)
 
 ## Developer Guide
